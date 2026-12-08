@@ -33,7 +33,7 @@ node tools/shots.js       # retakes the screenshots of the other web sites
 node tools/selfshot.js    # retakes this site's own screenshot and the social card (local server must be running)
 ```
 
-The game screenshots come from each game's repository and from the old games site. The ScaleConnect screenshots show the real staff page running against the project's fake scale, with made-up items. The Board Game Collector screens are golden images from that app's test suite. The Fair Deal Solitaire screens are from its style study, in `docs/art/screens` of the project folder, which is not on GitHub yet. The MapApp screens are from `docs/evidence` in its public repository, with owner names masked. Only use MapApp screens that are already public there.
+The game screenshots come from each game's repository and from the old games site. The ScaleConnect screenshots show the real staff page running against the project's fake scale, with made-up items. The Board Game Collector screens are golden images from that app's test suite. The Fair Deal Solitaire screens are from `docs/store/screenshots` in its repository, drawn by the game's own screenshot tool at the size of a Galaxy Z Fold5 cover screen. The MapApp screens are from `docs/evidence` in its public repository, with owner names masked. Only use MapApp screens that are already public there.
 
 ## Deploy
 
@@ -56,7 +56,7 @@ https://bartbasi.github.io/ is a copy of this site, served from the `bartbasi/ba
 ## Rules
 
 - No trackers, no cookies, no third-party requests. Fonts are served from the site (Anybody, Instrument Sans and Doto, all under the SIL Open Font License).
-- Every fact on the page comes from a repository, a README or a live site. Dates in the "Order of play" table are when each GitHub repository was created. Fair Deal Solitaire has no GitHub repository yet, so its date is its first commit.
+- Every fact on the page comes from a repository, a README or a live site. Dates in the "Order of play" table are when each GitHub repository was created. Fair Deal Solitaire was built in private first, so its date is its first commit; its repository was created on 7 December 2026.
 
 ## License
 
