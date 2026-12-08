@@ -37,7 +37,7 @@ const jobs = [
   ['fairdeal/modern_spider_normal.png', 'fairdeal/modern.webp', 600],
   ['mapapp/readout.png', 'mapapp/readout.webp', 600],
   ['mapapp/hybrid.png', 'mapapp/hybrid.webp', 600],
-  ['mapapp/publicland.png', 'mapapp/publicland.webp', 360, { scale: 2 }],
+  ['mapapp/sides.png', 'mapapp/sides.webp', 344, { scale: 2 }],
   ['boardgames/app_shell_default_light_compact.png', 'boardgames/scan.webp', 390, { scale: 2 }],
   ['boardgames/manual_entry_initial_light_compact.png', 'boardgames/enter.webp', 390, { scale: 2 }],
   ['web/bartbasi.png', 'web/bartbasi.webp', 1100, { q: 74 }],
