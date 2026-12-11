@@ -2,7 +2,7 @@
   "name": "freeplayinc.org",
   "private": true,
   "version": "1.0.0",
-  "description": "Source for freeplayinc.org, the Free Play, Inc. web site",
+  "description": "Source for freeplayinc.org, the Play, Inc. web site",
   "scripts": {
     "images": "node tools/images.js",
     "serve": "node tools/serve.js",

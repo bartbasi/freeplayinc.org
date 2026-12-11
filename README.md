@@ -1,6 +1,6 @@
 # freeplayinc.org
 
-Source for the Free Play, Inc. web site. It is one page of plain HTML, CSS and JavaScript with no framework and no build step. Cloudflare serves the `public/` folder as it is.
+Source for the Play, Inc. web site. It is one page of plain HTML, CSS and JavaScript with no framework and no build step. Cloudflare serves the `public/` folder as it is.
 
 ## Folders
 
@@ -60,13 +60,13 @@ https://bartbasi.github.io/ is a copy of this site, served from the `bartbasi/ba
 
 ## License
 
-Copyright 2026 Free Play, Inc.
+Copyright 2026 Play, Inc.
 
 freeplayinc.org is free software under the GNU General Public License, version 3, with three additional terms under section 7 of that license. They cover its code, design, text, drawings, icons and documents.
 
-1. Author attribution, 7(b): any work based on freeplayinc.org, in whole or in part, keeps the attribution "Based on freeplayinc.org, designed and written by Bart Basi, with assistance from Claude. Copyright 2026 Free Play, Inc." in its source code (by keeping the NOTICE file or its full text) and, if it has a user interface, among the legal notices it shows, such as the footer of a web page.
-2. Marking modified versions, 7(c) and 7(d): a modified version is marked as changed from the original and is not presented as the original freeplayinc.org. Beyond the attribution in term 1, it may not use the names Free Play, Inc. or Bart Basi to promote it or to suggest that they made or endorsed it.
-3. Name and icon, 7(c) and 7(e): the license grants no trademark rights to the names Free Play, Inc. and freeplayinc.org or to the Free Play, Inc. coin icon. A modified version you distribute uses its own name and icon instead. Saying it is "based on freeplayinc.org" is allowed, and term 1 requires it.
+1. Author attribution, 7(b): any work based on freeplayinc.org, in whole or in part, keeps the attribution "Based on freeplayinc.org, designed and written by Bart Basi, with assistance from Claude. Copyright 2026 Play, Inc." in its source code (by keeping the NOTICE file or its full text) and, if it has a user interface, among the legal notices it shows, such as the footer of a web page.
+2. Marking modified versions, 7(c) and 7(d): a modified version is marked as changed from the original and is not presented as the original freeplayinc.org. Beyond the attribution in term 1, it may not use the names Play, Inc. or Bart Basi to promote it or to suggest that they made or endorsed it.
+3. Name and icon, 7(c) and 7(e): the license grants no trademark rights to the names Play, Inc. and freeplayinc.org or to the Play, Inc. coin icon. A modified version you distribute uses its own name and icon instead. Saying it is "based on freeplayinc.org" is allowed, and term 1 requires it.
 
 The full license text is in [LICENSE](LICENSE). The additional terms, in their exact wording, are in [NOTICE](NOTICE).
 
